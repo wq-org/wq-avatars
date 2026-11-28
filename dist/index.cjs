@@ -456,6 +456,30 @@ var memoji_avatars_default = [
     sloganEn: "Ready to learn!",
     avatarIndex: 34,
     src: "/avatars/avatar_male_dutch_01.png"
+  },
+  {
+    id: "avatar_female_greek_01",
+    name: "Eleni",
+    country: "Greece",
+    countryCode: "GR",
+    flag: "\u{1F1EC}\u{1F1F7}",
+    locale: "el-GR",
+    slogan: "\u0388\u03C4\u03BF\u03B9\u03BC\u03B7 \u03BD\u03B1 \u03BC\u03AC\u03B8\u03C9!",
+    sloganEn: "Ready to learn!",
+    avatarIndex: 35,
+    src: "/avatars/avatar_female_greek_01.png"
+  },
+  {
+    id: "avatar_female_swiss_01",
+    name: "Lea",
+    country: "Switzerland",
+    countryCode: "CH",
+    flag: "\u{1F1E8}\u{1F1ED}",
+    locale: "de-CH",
+    slogan: "Bereit zum Lernen!",
+    sloganEn: "Ready to learn!",
+    avatarIndex: 36,
+    src: "/avatars/avatar_female_swiss_01.png"
   }
 ];
 

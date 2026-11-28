@@ -178,5 +178,29 @@
     "sloganEn": "Ready to learn!",
     "avatarIndex": 34,
     "image": "avatar_male_dutch_01.png"
+  },
+  {
+    "id": "avatar_female_greek_01",
+    "name": "Eleni",
+    "country": "Greece",
+    "countryCode": "GR",
+    "flag": "🇬🇷",
+    "locale": "el-GR",
+    "slogan": "Έτοιμη να μάθω!",
+    "sloganEn": "Ready to learn!",
+    "avatarIndex": 35,
+    "image": "avatar_female_greek_01.png"
+  },
+  {
+    "id": "avatar_female_swiss_01",
+    "name": "Lea",
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "flag": "🇨🇭",
+    "locale": "de-CH",
+    "slogan": "Bereit zum Lernen!",
+    "sloganEn": "Ready to learn!",
+    "avatarIndex": 36,
+    "image": "avatar_female_swiss_01.png"
   }
 ]
