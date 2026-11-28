@@ -100,7 +100,7 @@ var memoji_avatars_default = [
   {
     id: "avatar_female_Igptq_01",
     name: "Michelle",
-    country: "Unknown",
+    country: "LGBTQ+",
     countryCode: "XX",
     flag: "\u{1F3F3}\uFE0F\u200D\u{1F308}",
     locale: "en-US",
@@ -208,7 +208,7 @@ var memoji_avatars_default = [
   {
     id: "avatar_male_Igptq_01",
     name: "James",
-    country: "Unknown",
+    country: "LGBTQ+",
     countryCode: "XX",
     flag: "\u{1F3F3}\uFE0F\u200D\u{1F308}",
     locale: "en-US",
