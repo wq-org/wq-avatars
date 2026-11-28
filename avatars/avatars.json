@@ -166,5 +166,17 @@
     "sloganEn": "Ready to learn!",
     "avatarIndex": 33,
     "image": "avatar_female_spanish_03.png"
+  },
+  {
+    "id": "avatar_male_dutch_01",
+    "name": "Daan",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "flag": "🇳🇱",
+    "locale": "nl-NL",
+    "slogan": "Klaar om te leren!",
+    "sloganEn": "Ready to learn!",
+    "avatarIndex": 34,
+    "image": "avatar_male_dutch_01.png"
   }
 ]

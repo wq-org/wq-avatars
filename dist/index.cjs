@@ -444,6 +444,18 @@ var memoji_avatars_default = [
     sloganEn: "Ready to learn!",
     avatarIndex: 33,
     src: "/avatars/avatar_female_spanish_03.png"
+  },
+  {
+    id: "avatar_male_dutch_01",
+    name: "Daan",
+    country: "Netherlands",
+    countryCode: "NL",
+    flag: "\u{1F1F3}\u{1F1F1}",
+    locale: "nl-NL",
+    slogan: "Klaar om te leren!",
+    sloganEn: "Ready to learn!",
+    avatarIndex: 34,
+    src: "/avatars/avatar_male_dutch_01.png"
   }
 ];
 
